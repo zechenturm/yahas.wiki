@@ -1,6 +1,6 @@
 # Items
 
-Items are the core matter of yahas. Items hold state that can be updated or read by [plugins]() and [bindings](bindings). In short, bindings allow items to communicate with the outside world (e.g. MQTT) and plugins allow you to actually do something with them (like a REST API or web interface) At its core, all that yahas itself does is manage items and provide [plugins]() and [bindings](bindings) access to them.
+Items are the core matter of yahas. Items hold state that can be updated or read by [plugins](plugins) and [bindings](bindings). In short, bindings allow items to communicate with the outside world (e.g. MQTT) and plugins allow you to actually do something with them (like a REST API or web interface) At its core, all that yahas itself does is manage items and provide [plugins](plugins) and [bindings](bindings) access to them.
 
 ## Configuration
 
